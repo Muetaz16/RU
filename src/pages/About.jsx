@@ -2,12 +2,12 @@ import React from 'react';
 import { siteInfo } from '../data/initialNews';
 import { Users, Globe, CheckCircle2 } from 'lucide-react';
 import { motion } from 'framer-motion';
-import aboutImage from '../../assets/52ed7136-1f5f-4b71-8739-d20de0c8eac7.jpg';
-import headerImage from '../../assets/662bd573-6116-4d3f-9fb9-f6295782744d.jpg';
-import goalImageA from '../../assets/2b9389c8-b5e9-4df2-bef7-4992f1914bc4.jpg';
-import goalImageB from '../../assets/5d5eb55d-beb9-4952-b4f2-f33144550b33.jpg';
-import goalImageC from '../../assets/7f1f0626-9534-4f7d-a6bc-da83697f7756.jpg';
-import goalImageD from '../../assets/c0b29f57-283d-4ca3-8657-8b63fd05182a.jpg';
+const aboutImage = "/assets/52ed7136-1f5f-4b71-8739-d20de0c8eac7.jpg";
+const headerImage = "/assets/662bd573-6116-4d3f-9fb9-f6295782744d.jpg";
+const goalImageA = "/assets/2b9389c8-b5e9-4df2-bef7-4992f1914bc4.jpg";
+const goalImageB = "/assets/5d5eb55d-beb9-4952-b4f2-f33144550b33.jpg";
+const goalImageC = "/assets/7f1f0626-9534-4f7d-a6bc-da83697f7756.jpg";
+const goalImageD = "/assets/c0b29f57-283d-4ca3-8657-8b63fd05182a.jpg";
 
 const About = () => {
   const goalImages = [goalImageA, goalImageB, goalImageC, goalImageD];

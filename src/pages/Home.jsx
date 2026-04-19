@@ -5,9 +5,9 @@ import { useNewsStore } from '../store/newsStore';
 import { Users, Target, ArrowRight, Shield, Lightbulb } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import heroMain from '../../assets/c0b29f57-283d-4ca3-8657-8b63fd05182a.jpg';
-import heroSideA from '../../assets/2b9389c8-b5e9-4df2-bef7-4992f1914bc4.jpg';
-import heroSideB from '../../assets/7f1f0626-9534-4f7d-a6bc-da83697f7756.jpg';
+const heroMain = "/assets/c0b29f57-283d-4ca3-8657-8b63fd05182a.jpg";
+const heroSideA = "/assets/2b9389c8-b5e9-4df2-bef7-4992f1914bc4.jpg";
+const heroSideB = "/assets/7f1f0626-9534-4f7d-a6bc-da83697f7756.jpg";
 
 const Home = () => {
   const { news } = useNewsStore();

@@ -7,8 +7,8 @@ import News from './pages/News';
 import Contact from './pages/Contact';
 import Admin from './pages/Admin';
 import NewsDetails from './pages/NewsDetails';
-import footerImage from '../assets/5d5eb55d-beb9-4952-b4f2-f33144550b33.jpg';
-import logo from '../assets/logo.jpg';
+const footerImage = "/assets/5d5eb55d-beb9-4952-b4f2-f33144550b33.jpg";
+const logo = "/assets/logo.jpg";
 
 function App() {
   return (
