@@ -2,9 +2,9 @@ import React, { useState } from 'react';
 import { Mail, Phone, MapPin, Send, MessageCircle, Globe, Share2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { siteInfo } from '../data/initialNews';
-import infoImageA from '../../assets/2b9389c8-b5e9-4df2-bef7-4992f1914bc4.jpg';
-import infoImageB from '../../assets/7f1f0626-9534-4f7d-a6bc-da83697f7756.jpg';
-import infoImageC from '../../assets/f2a333d1-5198-423c-999c-e74cbe1518ef.jpg';
+const infoImageA = "/assets/2b9389c8-b5e9-4df2-bef7-4992f1914bc4.jpg";
+const infoImageB = "/assets/7f1f0626-9534-4f7d-a6bc-da83697f7756.jpg";
+const infoImageC = "/assets/f2a333d1-5198-423c-999c-e74cbe1518ef.jpg";
 
 const Contact = () => {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
