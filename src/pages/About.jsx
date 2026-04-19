@@ -22,7 +22,7 @@ const About = () => {
       {/* Header */}
       <section className="hero-section" style={{ padding: 'clamp(4rem, 10vh, 6rem) 0', minHeight: 'clamp(400px, 50vh, 500px)' }}>
         <div className="hero-overlay" style={{ 
-          backgroundImage: `linear-gradient(135deg, rgba(15, 23, 42, 0.92) 0%, rgba(30, 41, 59, 0.94) 70%), url(${headerImage})`,
+          backgroundImage: `linear-gradient(135deg, rgba(15, 23, 42, 0.98) 0%, rgba(30, 41, 59, 0.95) 100%), url(${headerImage})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }} />

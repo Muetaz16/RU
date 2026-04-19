@@ -36,9 +36,9 @@ const Home = () => {
       {/* Hero Section */}
       <section className="hero-section">
         <div className="hero-overlay" style={{
-            backgroundImage: `linear-gradient(135deg, rgba(23, 37, 84, 0.88), rgba(47, 13, 130, 0.75)), url(${heroMain})`,
+            backgroundImage: `linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.85) 100%), url(${heroMain})`,
             backgroundSize: 'cover',
-            backgroundPosition: '65% center',
+            backgroundPosition: 'center',
           }}
         />
         <div className="premium-container hero-content">
@@ -56,7 +56,7 @@ const Home = () => {
             }}>
               الشريك الرسمي للمهرجان العالمي للشباب
             </span>
-            <h1 className="hero-title" style={{ color: 'white' }}>
+            <h1 className="hero-title" style={{ color: 'white', textShadow: '0 4px 12px rgba(0,0,0,0.3)' }}>
               نصنع <span style={{ color: 'var(--primary)' }}>المستقبل</span> بأيادي شباب ليبيا
             </h1>
             <p className="hero-subtitle">

@@ -10,64 +10,85 @@ const NewsCard = ({ item }) => {
       className="premium-card"
       style={{
         height: '100%',
-        borderRadius: '26px',
+        borderRadius: '28px',
         overflow: 'hidden',
         background: 'white',
-        border: '1px solid rgba(0,0,0,0.03)',
+        border: '1px solid rgba(0,0,0,0.04)',
         display: 'flex',
         flexDirection: 'column',
+        boxShadow: 'var(--shadow-sm)',
+        transition: 'var(--transition)'
       }}
     >
-      {/* Visual Decoration */}
-      <div style={{
-        height: '8px',
-        background: 'linear-gradient(90deg, var(--primary) 0%, #fbbf24 100%)',
-        width: '100%'
-      }} />
-
-      <div style={{ padding: '2.5rem', display: 'flex', flexDirection: 'column', flex: 1, position: 'relative' }}>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.5rem' }}>
-          <span
-            style={{
-              background: 'rgba(251, 186, 0, 0.1)',
-              color: 'var(--primary)',
-              padding: '0.4rem 1.2rem',
-              borderRadius: '10px',
-              fontSize: '0.85rem',
-              fontWeight: 800,
-            }}
-          >
-            {item.category}
-          </span>
-          <Sparkles size={18} color="var(--primary)" />
+      {/* Card Image / Header */}
+      <div style={{ position: 'relative', height: '220px', overflow: 'hidden', background: 'var(--secondary-dark)' }}>
+        {item.image ? (
+          <img 
+            src={item.image} 
+            alt={item.title} 
+            className="hover-scale"
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }} 
+          />
+        ) : (
+          <div style={{ 
+            width: '100%', 
+            height: '100%', 
+            background: 'linear-gradient(135deg, var(--secondary) 0%, var(--primary) 200%)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            opacity: 0.9
+          }}>
+            <Sparkles size={48} color="rgba(255,255,255,0.2)" />
+          </div>
+        )}
+        <div style={{
+          position: 'absolute',
+          top: '1.2rem',
+          right: '1.2rem',
+          background: 'rgba(255,255,255,0.95)',
+          padding: '0.4rem 1.2rem',
+          borderRadius: '12px',
+          fontSize: '0.85rem',
+          fontWeight: 800,
+          color: 'var(--secondary)',
+          display: 'flex',
+          alignItems: 'center',
+          gap: '0.5rem',
+          backdropFilter: 'blur(8px)',
+          boxShadow: 'var(--shadow-sm)'
+        }}>
+          <Sparkles size={14} color="var(--primary)" /> {item.category}
         </div>
+      </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', fontSize: '0.9rem', color: 'var(--text-muted)', marginBottom: '1.2rem', fontWeight: 700 }}>
-          <Calendar size={16} color="var(--primary)" />
+      <div style={{ padding: 'clamp(1.5rem, 4vw, 2.5rem)', display: 'flex', flexDirection: 'column', flex: 1 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.7rem', fontSize: '0.9rem', color: 'var(--text-muted)', marginBottom: '1.5rem', fontWeight: 700 }}>
+          <Calendar size={18} color="var(--primary)" />
           {item.date}
         </div>
         
         <h3 style={{ 
-          fontSize: '1.4rem', 
+          fontSize: 'clamp(1.2rem, 3vw, 1.4rem)', 
           marginBottom: '1.2rem', 
           lineHeight: '1.5',
           color: 'var(--secondary)',
-          fontWeight: 800
+          fontWeight: 900
         }}>
           {item.title}
         </h3>
 
         <p style={{ 
-          fontSize: '1rem', 
+          fontSize: '0.95rem', 
           color: 'var(--text-muted)', 
-          marginBottom: '2rem',
-          lineHeight: '1.7',
+          marginBottom: '2.5rem',
+          lineHeight: '1.8',
           display: '-webkit-box',
           WebkitLineClamp: 3,
           WebkitBoxOrient: 'vertical',
           overflow: 'hidden',
           flexGrow: 1,
-          fontWeight: 500
+          fontWeight: 600
         }}>
           {item.summary || item.content}
         </p>
@@ -80,13 +101,13 @@ const NewsCard = ({ item }) => {
             gap: '0.8rem', 
             color: 'var(--primary)', 
             fontWeight: 800,
-            fontSize: '1.05rem',
+            fontSize: '1.1rem',
             marginTop: 'auto',
-            transition: 'gap 0.3s'
+            padding: '0.5rem 0'
           }}
           className="hover-arrow"
         >
-          اقرأ المزيد <ArrowLeft size={18} />
+          اقرأ التفاصيل <ArrowLeft size={20} />
         </Link>
       </div>
     </motion.div>

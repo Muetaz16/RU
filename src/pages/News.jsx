@@ -23,7 +23,7 @@ const News = () => {
       {/* Header */}
       <section className="hero-section" style={{ padding: 'clamp(4rem, 10vh, 6rem) 0', minHeight: 'clamp(350px, 40vh, 450px)' }}>
         <div className="hero-overlay" style={{ 
-            background: 'linear-gradient(135deg, var(--secondary) 0%, var(--secondary-dark) 100%)',
+            background: 'linear-gradient(135deg, rgba(15, 23, 42, 0.98) 0%, rgba(30, 41, 59, 0.9) 100%)',
             opacity: 0.95
         }} />
         <div className="premium-container hero-content">
@@ -31,7 +31,7 @@ const News = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             className="hero-title"
-            style={{ color: 'var(--primary)', marginBottom: '1.5rem' }}
+            style={{ color: 'var(--primary)', marginBottom: '1.5rem', textShadow: '0 4px 12px rgba(0,0,0,0.5)' }}
           >
             آخر الأخبار والفعاليات
           </motion.h1>
